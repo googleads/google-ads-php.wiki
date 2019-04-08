@@ -4,13 +4,13 @@ This guide will walk you through how to setup OAuth2 for API access using your o
 
 Follow the steps to [configure a Google API Console project for the Google Ads API](https://developers.google.com/google-ads/api/docs/oauth/cloud-project).
 
+Note the **client ID and secret**, then come back to this page.
+
 :star2: **IMPORTANT:** The example below requires that you register the following as one of the **Authorized redirect URIs** in your project:
 
 ```
 http://localhost/oauth2callback
 ```
-
-Note the **client ID and secret**, then come back to this page.
 
 ### Step 2 - Setting up the client library
 
